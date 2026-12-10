@@ -1,0 +1,16 @@
+C:\simulation\Database2\Asmaa329-Database-Assignment-2-Creating-Tables\ProductExceptSelf\bin\Debug\net10.0\ProductExceptSelf.exe
+C:\simulation\Database2\Asmaa329-Database-Assignment-2-Creating-Tables\ProductExceptSelf\bin\Debug\net10.0\ProductExceptSelf.deps.json
+C:\simulation\Database2\Asmaa329-Database-Assignment-2-Creating-Tables\ProductExceptSelf\bin\Debug\net10.0\ProductExceptSelf.runtimeconfig.json
+C:\simulation\Database2\Asmaa329-Database-Assignment-2-Creating-Tables\ProductExceptSelf\bin\Debug\net10.0\ProductExceptSelf.dll
+C:\simulation\Database2\Asmaa329-Database-Assignment-2-Creating-Tables\ProductExceptSelf\bin\Debug\net10.0\ProductExceptSelf.pdb
+C:\simulation\Database2\Asmaa329-Database-Assignment-2-Creating-Tables\ProductExceptSelf\obj\Debug\net10.0\ProductExceptSelf.GeneratedMSBuildEditorConfig.editorconfig
+C:\simulation\Database2\Asmaa329-Database-Assignment-2-Creating-Tables\ProductExceptSelf\obj\Debug\net10.0\ProductExceptSelf.AssemblyInfoInputs.cache
+C:\simulation\Database2\Asmaa329-Database-Assignment-2-Creating-Tables\ProductExceptSelf\obj\Debug\net10.0\ProductExceptSelf.AssemblyInfo.cs
+C:\simulation\Database2\Asmaa329-Database-Assignment-2-Creating-Tables\ProductExceptSelf\obj\Debug\net10.0\ProductExceptSelf.csproj.CoreCompileInputs.cache
+C:\simulation\Database2\Asmaa329-Database-Assignment-2-Creating-Tables\ProductExceptSelf\obj\Debug\net10.0\ProductExceptSelf.sourcelink.json
+C:\simulation\Database2\Asmaa329-Database-Assignment-2-Creating-Tables\ProductExceptSelf\obj\Debug\net10.0\ProductExceptSelf.dll
+C:\simulation\Database2\Asmaa329-Database-Assignment-2-Creating-Tables\ProductExceptSelf\obj\Debug\net10.0\refint\ProductExceptSelf.dll
+C:\simulation\Database2\Asmaa329-Database-Assignment-2-Creating-Tables\ProductExceptSelf\obj\Debug\net10.0\ProductExceptSelf.pdb
+C:\simulation\Database2\Asmaa329-Database-Assignment-2-Creating-Tables\ProductExceptSelf\obj\Debug\net10.0\ProductExceptSelf.genruntimeconfig.cache
+C:\simulation\Database2\Asmaa329-Database-Assignment-2-Creating-Tables\ProductExceptSelf\obj\Debug\net10.0\ref\ProductExceptSelf.dll
+C:\simulation\Database2\Asmaa329-Database-Assignment-2-Creating-Tables\ProductExceptSelf\obj\Debug\net10.0\ProductE.BC6730A7.Up2Date

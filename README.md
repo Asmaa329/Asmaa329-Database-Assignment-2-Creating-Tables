@@ -1,2 +1,3 @@
-# Asmaa329-Database-Assignment-2-Creating-Tables
-Assignment repo for assignment/1-12 (Database Assignment 2 : Creating Tables)
+Asmaa Diab Abdelsamee Ragheb
+Group #1 .NET sat & Tue 2pm
+

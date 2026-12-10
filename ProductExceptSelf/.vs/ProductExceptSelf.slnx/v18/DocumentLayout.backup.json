@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\simulation\\Database2\\Asmaa329-Database-Assignment-2-Creating-Tables\\ProductExceptSelf\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6AD8135C-29F4-473A-89CE-1A6EDCA51BF4}|ProductExceptSelf.csproj|c:\\simulation\\database2\\asmaa329-database-assignment-2-creating-tables\\productexceptself\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AD8135C-29F4-473A-89CE-1A6EDCA51BF4}|ProductExceptSelf.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AD8135C-29F4-473A-89CE-1A6EDCA51BF4}|ProductExceptSelf.csproj|c:\\simulation\\database2\\asmaa329-database-assignment-2-creating-tables\\productexceptself\\solution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AD8135C-29F4-473A-89CE-1A6EDCA51BF4}|ProductExceptSelf.csproj|solutionrelative:solution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Solution.cs",
+              "DocumentMoniker": "C:\\simulation\\Database2\\Asmaa329-Database-Assignment-2-Creating-Tables\\ProductExceptSelf\\Solution.cs",
+              "RelativeDocumentMoniker": "Solution.cs",
+              "ToolTip": "C:\\simulation\\Database2\\Asmaa329-Database-Assignment-2-Creating-Tables\\ProductExceptSelf\\Solution.cs",
+              "RelativeToolTip": "Solution.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T11:43:51.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\simulation\\Database2\\Asmaa329-Database-Assignment-2-Creating-Tables\\ProductExceptSelf\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\simulation\\Database2\\Asmaa329-Database-Assignment-2-Creating-Tables\\ProductExceptSelf\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T11:23:40.671Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
